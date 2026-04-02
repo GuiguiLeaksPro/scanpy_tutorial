@@ -1,0 +1,15 @@
+# Data files
+data/*.h5ad
+data/*.tar.gz
+data/filtered_gene_bc_matrices/
+
+# Output files
+write/*.h5ad
+
+# Scanpy cache
+cache/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
